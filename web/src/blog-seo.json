@@ -1,0 +1,591 @@
+{
+  "site": {
+    "url": "https://getcroc.com",
+    "name": "croc",
+    "locale": "en_US",
+    "language": "en-US",
+    "authorName": "Zackary Scholl",
+    "authorUrl": "https://schollz.com/",
+    "publisherName": "croc",
+    "projectUrl": "https://infinitedigits.co/croc/",
+    "repositoryUrl": "https://github.com/schollz/croc",
+    "logo": "/croc.png"
+  },
+  "index": {
+    "title": "The croc blog: guides, experiments, and release notes",
+    "description": "Release notes, experiments, and practical guides to sending files with croc.",
+    "keywords": [
+      "croc blog",
+      "croc release notes",
+      "shared terminal",
+      "encrypted file transfer",
+      "secure file sharing",
+      "password-authenticated key exchange",
+      "file transfer relay"
+    ],
+    "image": "/blog/images/blog-field-notes.webp",
+    "socialImage": "/blog/images/blog-field-notes.jpg",
+    "imageAlt": "An open field notebook containing simple symbols for a relay, code tiles, a key, and a file."
+  },
+  "posts": [
+    {
+      "slug": "croc-v11-7-release-update",
+      "title": "croc v11.7 gets ready for post-quantum crypto",
+      "seoTitle": "croc v11.7 Gets Ready for Post-Quantum Crypto",
+      "kind": "update",
+      "description": "Experimental post-quantum key exchange, browser receive links in the CLI, and a relay directory that can change without a new release.",
+      "category": "Release notes",
+      "publishedAt": "2026-12-08",
+      "modifiedAt": "2026-12-08",
+      "wordCount": 479,
+      "readingMinutes": 3,
+      "relatedSlugs": [
+        "pake-step-by-step",
+        "browser-meets-terminal"
+      ],
+      "keywords": [
+        "croc v11.7",
+        "post-quantum key exchange",
+        "ML-KEM-1024",
+        "P-384",
+        "CPaceOQUAKE",
+        "encrypted file transfer",
+        "browser receive links",
+        "croc relay directory"
+      ],
+      "image": "/blog/images/croc-v11-7-release-update.webp",
+      "socialImage": "/blog/images/croc-v11-7-release-update.jpg",
+      "imageAlt": "Two interlocking teal and gold keys on an ivory background represent croc v11.7’s experimental hybrid key exchange.",
+      "thumbnailImage": "/blog/images/square/croc-v11-7-release-update.webp"
+    },
+    {
+      "slug": "what-it-costs-to-run-croc",
+      "title": "What it costs to keep croc running",
+      "seoTitle": "What It Costs to Keep croc Running: Donations and Server Bills",
+      "description": "Two years of donations and server bills, and why continued support matters.",
+      "category": "Project finances",
+      "publishedAt": "2026-12-07",
+      "modifiedAt": "2026-12-07",
+      "wordCount": 131,
+      "readingMinutes": 1,
+      "relatedSlugs": [
+        "how-croc-moves-a-file",
+        "why-croc-works-this-way"
+      ],
+      "keywords": [
+        "croc donations",
+        "croc server costs",
+        "GitHub Sponsors",
+        "open source funding",
+        "croc hosting"
+      ],
+      "image": "/blog/images/what-it-costs-to-run-croc.webp",
+      "socialImage": "/blog/images/what-it-costs-to-run-croc.jpg",
+      "imageAlt": "Croc donations of $2,567 compared with $2,814 in server costs, leaving a $247 shortfall.",
+      "thumbnailImage": "/blog/images/square/what-it-costs-to-run-croc.webp"
+    },
+    {
+      "slug": "croc-defaults-to-p384",
+      "title": "croc now defaults to P-384",
+      "seoTitle": "croc Now Defaults to P-384 for Key Exchange",
+      "description": "A precautionary change to croc’s default key exchange while the details of the P-256 concerns emerge.",
+      "category": "Security",
+      "publishedAt": "2026-12-07",
+      "modifiedAt": "2026-12-07",
+      "wordCount": 100,
+      "readingMinutes": 1,
+      "relatedSlugs": [
+        "why-croc-is-secure",
+        "pake-step-by-step"
+      ],
+      "keywords": [
+        "croc security",
+        "P-384",
+        "P-256",
+        "password-authenticated key exchange",
+        "croc encryption"
+      ],
+      "image": "/blog/images/croc-defaults-to-p384.webp",
+      "socialImage": "/blog/images/croc-defaults-to-p384.jpg",
+      "imageAlt": "Two computers exchange messages and independently derive the same cryptographic key.",
+      "thumbnailImage": "/blog/images/square/croc-defaults-to-p384.webp"
+    },
+    {
+      "slug": "croc-v11-6-release-update",
+      "title": "croc v11.6 spends less time waiting",
+      "seoTitle": "croc v11.6: Faster Folder Transfers and Browser Updates",
+      "description": "Faster folder transfers, a smaller browser engine, and new verification words on main.",
+      "kind": "update",
+      "category": "Release notes",
+      "publishedAt": "2026-11-29",
+      "modifiedAt": "2026-11-29",
+      "wordCount": 461,
+      "readingMinutes": 3,
+      "relatedSlugs": [
+        "croc-cli-speed-comparison",
+        "pake-step-by-step"
+      ],
+      "keywords": [
+        "croc v11.6",
+        "croc release notes",
+        "small file transfers",
+        "native browser transfers",
+        "verification words",
+        "croc confirm",
+        "symbolic links"
+      ],
+      "image": "/blog/images/croc-v11-6-release-update.webp",
+      "socialImage": "/blog/images/croc-v11-6-release-update.jpg",
+      "imageAlt": "A browser window and a terminal exchange a file across a shared connection.",
+      "thumbnailImage": "/blog/images/square/croc-v11-6-release-update.webp"
+    },
+    {
+      "slug": "why-croc-is-secure",
+      "title": "Why croc is secure",
+      "description": "How a short code establishes a strong encryption key and keeps your files private, even from the relay.",
+      "category": "Security",
+      "publishedAt": "2026-11-29",
+      "seoTitle": "Why croc Is Secure: Encryption Explained in Plain English",
+      "modifiedAt": "2026-11-29",
+      "wordCount": 659,
+      "readingMinutes": 4,
+      "relatedSlugs": [
+        "pake-step-by-step",
+        "what-four-word-code-does"
+      ],
+      "keywords": [
+        "croc security",
+        "croc encryption",
+        "end-to-end encryption",
+        "PAKE explained",
+        "SPAKE2",
+        "secure file transfer"
+      ],
+      "image": "/blog/images/why-croc-is-secure.webp",
+      "socialImage": "/blog/images/why-croc-is-secure.jpg",
+      "imageAlt": "Two computers exchange messages and independently derive the same cryptographic key.",
+      "thumbnailImage": "/blog/images/square/why-croc-is-secure.webp"
+    },
+    {
+      "slug": "croc-v11-5-release-update",
+      "title": "croc v11.5 can update itself",
+      "seoTitle": "croc v11.5: Safe Self-Updates and Clearer SSH Sessions",
+      "description": "croc v11.5 adds a verified standalone updater and clearer messages for shared SSH sessions.",
+      "kind": "update",
+      "category": "Release notes",
+      "publishedAt": "2026-09-05",
+      "modifiedAt": "2026-11-01",
+      "wordCount": 561,
+      "readingMinutes": 3,
+      "relatedSlugs": [
+        "croc-v11-4-release-update",
+        "share-terminal-with-croc-ssh"
+      ],
+      "keywords": [
+        "croc v11.5",
+        "croc release notes",
+        "croc update",
+        "croc self-update",
+        "croc-update",
+        "safe software updates",
+        "croc ssh",
+        "shared terminal",
+        "SSH reconnect"
+      ],
+      "image": "/blog/images/croc-v11-5-release-update.webp",
+      "socialImage": "/blog/images/croc-v11-5-release-update.jpg",
+      "imageAlt": "A teal download arrow enters a tray beside a gold verification checkmark on an ivory background.",
+      "thumbnailImage": "/blog/images/square/croc-v11-5-release-update.webp"
+    },
+    {
+      "slug": "croc-v11-4-release-update",
+      "title": "croc v11.4 shares the terminal",
+      "seoTitle": "croc v11.4: Secure Terminal Sharing from CLI and Browser",
+      "description": "croc v11.4 shares one persistent terminal through separate read/write and read-only invitations, from the CLI or browser.",
+      "kind": "update",
+      "category": "Release notes",
+      "publishedAt": "2026-09-03",
+      "modifiedAt": "2026-11-01",
+      "wordCount": 560,
+      "readingMinutes": 3,
+      "relatedSlugs": [
+        "share-terminal-with-croc-ssh",
+        "croc-v11-3-release-update"
+      ],
+      "keywords": [
+        "croc v11.4",
+        "croc release notes",
+        "croc ssh",
+        "shared terminal",
+        "collaborative terminal",
+        "browser SSH client",
+        "read-only terminal sharing",
+        "remote pair programming"
+      ],
+      "image": "/blog/images/croc-v11-4-release-update.webp",
+      "socialImage": "/blog/images/croc-v11-4-release-update.jpg",
+      "imageAlt": "A teal terminal window above two gold figures represents sharing a terminal on an ivory background.",
+      "thumbnailImage": "/blog/images/square/croc-v11-4-release-update.webp"
+    },
+    {
+      "slug": "share-terminal-with-croc-ssh",
+      "title": "Share a terminal with croc ssh",
+      "seoTitle": "croc v11.4 SSH: Share a Terminal with a Six-Word Code",
+      "description": "Run croc ssh to share one terminal, with separate read/write and read-only invitations for CLI and browser guests.",
+      "category": "Remote terminals",
+      "publishedAt": "2026-09-03",
+      "modifiedAt": "2026-11-01",
+      "wordCount": 798,
+      "readingMinutes": 4,
+      "relatedSlugs": [
+        "croc-v11-4-release-update",
+        "pake-step-by-step"
+      ],
+      "keywords": [
+        "croc v11.4",
+        "croc ssh",
+        "shared terminal",
+        "collaborative terminal",
+        "tmate alternative",
+        "remote pair programming",
+        "read-only terminal sharing",
+        "browser SSH client",
+        "Tailcat",
+        "PAKE"
+      ],
+      "image": "/blog/images/share-terminal-with-croc-ssh.webp",
+      "socialImage": "/blog/images/share-terminal-with-croc-ssh.jpg",
+      "imageAlt": "One host terminal connects to two guest terminals with teal and gold title bars on an ivory background.",
+      "thumbnailImage": "/blog/images/square/share-terminal-with-croc-ssh.webp"
+    },
+    {
+      "slug": "croc-v11-3-release-update",
+      "title": "croc v11.3 goes peer-to-peer",
+      "seoTitle": "croc v11.3: Tailcat WireGuard, DERP, and Relay Fallback",
+      "description": "croc v11.3 adds direct WireGuard transfers, with public DERP and croc relays available when a direct route is blocked.",
+      "kind": "update",
+      "category": "Release notes",
+      "publishedAt": "2026-08-24",
+      "modifiedAt": "2026-11-01",
+      "wordCount": 852,
+      "readingMinutes": 5,
+      "relatedSlugs": [
+        "croc-v11-release-update",
+        "how-croc-moves-a-file"
+      ],
+      "keywords": [
+        "croc v11.3",
+        "croc release notes",
+        "peer-to-peer file transfer",
+        "DERP file transfer",
+        "WireGuard file transfer",
+        "UDP hole punching",
+        "Tailscale DERP",
+        "command-line file transfer"
+      ],
+      "image": "/blog/images/croc-v11-3-release-update.webp",
+      "socialImage": "/blog/images/croc-v11-3-release-update.jpg",
+      "imageAlt": "Two teal laptops connected by a gold double-headed arrow represent peer-to-peer transfers on an ivory background.",
+      "thumbnailImage": "/blog/images/square/croc-v11-3-release-update.webp"
+    },
+    {
+      "slug": "croc-cli-speed-comparison",
+      "title": "How fast is croc?",
+      "seoTitle": "croc Speed Test: Ten CLI File-Transfer Tools Compared",
+      "description": "I compared croc, SCP, rsync, and other file-transfer tools with a full Git clone and a 317.52 MB audio file from Mac to Toronto.",
+      "category": "Benchmarks",
+      "publishedAt": "2026-08-23",
+      "modifiedAt": "2026-11-01",
+      "wordCount": 654,
+      "readingMinutes": 4,
+      "relatedSlugs": [
+        "compare-file-transfer-tools",
+        "how-croc-moves-a-file"
+      ],
+      "keywords": [
+        "croc speed test",
+        "CLI file transfer benchmark",
+        "croc vs Magic Wormhole",
+        "croc vs Sendme",
+        "croc vs DashBeam",
+        "WebWormhole speed",
+        "Floe speed",
+        "AirPipe speed",
+        "derphole speed",
+        "wormhole-william speed",
+        "file transfer protocol",
+        "WebRTC file transfer",
+        "QUIC file transfer",
+        "command-line file transfer",
+        "scp transfer speed",
+        "rsync transfer speed"
+      ],
+      "image": "/blog/images/croc-cli-speed-comparison.webp",
+      "socialImage": "/blog/images/croc-cli-speed-comparison.jpg",
+      "imageAlt": "Two terminal windows exchange an audio file across the United States while a stopwatch measures the transfer.",
+      "thumbnailImage": "/blog/images/square/croc-cli-speed-comparison.webp"
+    },
+    {
+      "slug": "croc-v11-release-update",
+      "title": "From croc v10 to v11",
+      "seoTitle": "croc v11: Features and Fixes from v11.0.0 to v11.1.1",
+      "description": "croc v11 strengthens the handshake and relay limits, adds group stored transfers, and makes browser startup and terminal output clearer.",
+      "kind": "update",
+      "category": "Release notes",
+      "publishedAt": "2026-08-16",
+      "modifiedAt": "2026-11-01",
+      "wordCount": 692,
+      "readingMinutes": 4,
+      "relatedSlugs": [
+        "share-stored-file-with-group",
+        "pake-step-by-step"
+      ],
+      "keywords": [
+        "croc v11",
+        "croc release notes",
+        "croc v11.1.1",
+        "encrypted file transfer",
+        "multi-recipient file sharing",
+        "PAKE security",
+        "croc web"
+      ],
+      "image": "/blog/images/croc-v11-release-update.webp",
+      "socialImage": "/blog/images/croc-v11-release-update.jpg",
+      "imageAlt": "A teal shield with an ivory checkmark and a gold key represents the croc v11 release.",
+      "thumbnailImage": "/blog/images/square/croc-v11-release-update.webp"
+    },
+    {
+      "slug": "why-croc-works-this-way",
+      "title": "Why croc works this way",
+      "description": "Croc began with a turkey documentary I wanted to send to a friend, without asking her to configure a file-transfer system.",
+      "category": "Origins",
+      "publishedAt": "2026-08-08",
+      "modifiedAt": "2026-11-01",
+      "wordCount": 415,
+      "readingMinutes": 2,
+      "relatedSlugs": [
+        "how-croc-moves-a-file",
+        "what-four-word-code-does"
+      ],
+      "keywords": [
+        "croc file transfer",
+        "secure file sharing",
+        "PAKE",
+        "file transfer relay",
+        "port forwarding"
+      ],
+      "image": "/blog/images/why-croc-works-this-way.webp",
+      "socialImage": "/blog/images/why-croc-works-this-way.jpg",
+      "imageAlt": "Two computers connected by a direct line, with a shared key and confirmation checkmark.",
+      "thumbnailImage": "/blog/images/square/why-croc-works-this-way.webp"
+    },
+    {
+      "slug": "how-croc-moves-a-file",
+      "title": "The relay is not a waiting room",
+      "description": "The relay forwards encrypted bytes as they arrive, so the receiver can start before the sender finishes.",
+      "category": "How it works",
+      "publishedAt": "2026-08-08",
+      "modifiedAt": "2026-11-01",
+      "wordCount": 238,
+      "readingMinutes": 2,
+      "relatedSlugs": [
+        "why-croc-works-this-way",
+        "stored-transfer-one-download"
+      ],
+      "keywords": [
+        "file transfer relay",
+        "real-time file transfer",
+        "secure file sharing",
+        "croc",
+        "encrypted file transfer"
+      ],
+      "image": "/blog/images/how-croc-moves-a-file.webp",
+      "socialImage": "/blog/images/how-croc-moves-a-file.jpg",
+      "imageAlt": "Two devices connected through a central relay, with three file packets moving between them.",
+      "thumbnailImage": "/blog/images/square/how-croc-moves-a-file.webp"
+    },
+    {
+      "slug": "what-four-word-code-does",
+      "title": "What the three words are doing",
+      "description": "Three words help croc clients meet and authenticate a fresh key. They still need to be kept private while the transfer is live.",
+      "category": "Security",
+      "publishedAt": "2026-08-08",
+      "modifiedAt": "2026-11-01",
+      "wordCount": 277,
+      "readingMinutes": 2,
+      "relatedSlugs": [
+        "pake-step-by-step",
+        "why-croc-works-this-way"
+      ],
+      "keywords": [
+        "croc code phrase",
+        "PAKE",
+        "password-authenticated key exchange",
+        "secure key exchange",
+        "encrypted file transfer"
+      ],
+      "image": "/blog/images/what-four-word-code-does.webp",
+      "socialImage": "/blog/images/what-four-word-code-does.jpg",
+      "imageAlt": "Blank code tiles converge into one cryptographic key.",
+      "thumbnailImage": "/blog/images/square/what-four-word-code-does.webp"
+    },
+    {
+      "slug": "pake-step-by-step",
+      "title": "PAKE, step by step",
+      "description": "How croc turns a shared phrase into a fresh key, checks both peers, and keeps the phrase and key off the network.",
+      "category": "Security",
+      "publishedAt": "2026-08-08",
+      "modifiedAt": "2026-11-01",
+      "wordCount": 619,
+      "readingMinutes": 3,
+      "relatedSlugs": [
+        "what-four-word-code-does",
+        "browser-meets-terminal"
+      ],
+      "keywords": [
+        "PAKE explained",
+        "password-authenticated key exchange",
+        "SPAKE2",
+        "mutual key confirmation",
+        "croc encryption"
+      ],
+      "image": "/blog/images/pake-step-by-step.webp",
+      "socialImage": "/blog/images/pake-step-by-step.jpg",
+      "imageAlt": "Two computers exchange messages and independently derive the same cryptographic key.",
+      "thumbnailImage": "/blog/images/square/pake-step-by-step.webp"
+    },
+    {
+      "slug": "send-file-from-browser",
+      "title": "Send a file without installing anything",
+      "description": "Choose files, share the code, and keep the browser open until the receiver has verified the transfer.",
+      "category": "Start here",
+      "publishedAt": "2026-08-08",
+      "modifiedAt": "2026-11-01",
+      "wordCount": 225,
+      "readingMinutes": 2,
+      "relatedSlugs": [
+        "browser-meets-terminal",
+        "how-croc-moves-a-file"
+      ],
+      "keywords": [
+        "browser file transfer",
+        "send files online",
+        "encrypted file transfer",
+        "no-install file sharing",
+        "croc web"
+      ],
+      "image": "/blog/images/send-file-from-browser.webp",
+      "socialImage": "/blog/images/send-file-from-browser.jpg",
+      "imageAlt": "A web browser sends a file directly to a receiving device.",
+      "thumbnailImage": "/blog/images/square/send-file-from-browser.webp"
+    },
+    {
+      "slug": "browser-meets-terminal",
+      "title": "A browser and a terminal can share the same file",
+      "description": "The browser and CLI can join the same croc transfer, so each person can use the interface that suits their device.",
+      "category": "Field guide",
+      "publishedAt": "2026-08-08",
+      "modifiedAt": "2026-11-01",
+      "wordCount": 229,
+      "readingMinutes": 2,
+      "relatedSlugs": [
+        "send-file-from-browser",
+        "stored-transfer-one-download"
+      ],
+      "keywords": [
+        "browser to terminal transfer",
+        "CLI file transfer",
+        "cross-platform file sharing",
+        "croc web",
+        "encrypted file transfer"
+      ],
+      "image": "/blog/images/browser-meets-terminal.webp",
+      "socialImage": "/blog/images/browser-meets-terminal.jpg",
+      "imageAlt": "A browser window and command-line terminal are connected by a file transfer.",
+      "thumbnailImage": "/blog/images/square/browser-meets-terminal.webp"
+    },
+    {
+      "slug": "stored-transfer-one-download",
+      "title": "When both computers cannot be online at once",
+      "description": "Stored mode lets the sender finish now and the receiver download later, within a chosen lifetime and download limit.",
+      "category": "Stored transfers",
+      "publishedAt": "2026-08-08",
+      "modifiedAt": "2026-11-01",
+      "wordCount": 324,
+      "readingMinutes": 2,
+      "relatedSlugs": [
+        "share-stored-file-with-group",
+        "browser-meets-terminal"
+      ],
+      "keywords": [
+        "asynchronous file transfer",
+        "encrypted file storage",
+        "limited downloads",
+        "expiring file link",
+        "secure file sharing"
+      ],
+      "image": "/blog/images/stored-transfer-one-download.webp",
+      "socialImage": "/blog/images/stored-transfer-one-download.jpg",
+      "imageAlt": "A locked parcel waits for a limited time and a configured number of verified downloads.",
+      "thumbnailImage": "/blog/images/square/stored-transfer-one-download.webp"
+    },
+    {
+      "slug": "share-stored-file-with-group",
+      "title": "Send one file to a group, on their schedule",
+      "description": "Upload one encrypted file for a group, then choose how many downloads can finish and when the transfer expires.",
+      "category": "Stored transfers",
+      "publishedAt": "2026-08-11",
+      "modifiedAt": "2026-11-01",
+      "wordCount": 413,
+      "readingMinutes": 2,
+      "relatedSlugs": [
+        "stored-transfer-one-download",
+        "browser-meets-terminal"
+      ],
+      "keywords": [
+        "send file to multiple people",
+        "encrypted group file sharing",
+        "expiring download link",
+        "limited downloads",
+        "croc stored transfer"
+      ],
+      "image": "/blog/images/share-stored-file-with-group.webp",
+      "socialImage": "/blog/images/share-stored-file-with-group.jpg",
+      "imageAlt": "One locked parcel branches toward three recipient devices while a clock marks the shared download window.",
+      "thumbnailImage": "/blog/images/square/share-stored-file-with-group.webp"
+    },
+    {
+      "slug": "compare-file-transfer-tools",
+      "title": "40 ways to send a file",
+      "seoTitle": "40 Ways to Send a File: croc and 39 Alternatives",
+      "description": "Forty file-transfer tools compared by resume support, accounts, browser and CLI access, encryption, availability, and transfer routes.",
+      "category": "Field guide",
+      "publishedAt": "2026-08-12",
+      "modifiedAt": "2026-11-01",
+      "wordCount": 1917,
+      "readingMinutes": 10,
+      "relatedSlugs": [
+        "browser-meets-terminal",
+        "send-file-from-browser"
+      ],
+      "keywords": [
+        "file transfer tools comparison",
+        "croc alternatives",
+        "resumable file transfer",
+        "browser to CLI file transfer",
+        "secure file transfer",
+        "peer-to-peer file transfer",
+        "cross-platform file sharing",
+        "no account file transfer",
+        "derphole file transfer",
+        "wormhole-william",
+        "Floe file transfer",
+        "AirPipe file transfer"
+      ],
+      "image": "/blog/images/compare-file-transfer-tools.webp",
+      "socialImage": "/blog/images/compare-file-transfer-tools.jpg",
+      "imageAlt": "File transfer tools comparison showing one file connected to browser, CLI, desktop, mobile, cloud, and synchronization routes.",
+      "thumbnailImage": "/blog/images/square/compare-file-transfer-tools.webp"
+    }
+  ]
+}
